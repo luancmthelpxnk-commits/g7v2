@@ -1,0 +1,1004 @@
+{
+  "modules": [
+    {
+      "key": "dashboard",
+      "label": "Bảng điều khiển",
+      "icon": "▦",
+      "group": "Điều hành",
+      "page": "dashboard",
+      "functions": [
+        "Bảng điều khiển theo vai trò",
+        "Việc cần xử lý hôm nay",
+        "Cảnh báo thiếu thiết bị",
+        "Tình hình kho theo địa điểm",
+        "Show trong 7 ngày tới",
+        "Tìm nhanh thiết bị / show / phiếu"
+      ]
+    },
+    {
+      "key": "catalog",
+      "label": "Danh mục thiết bị – vật tư",
+      "icon": "◈",
+      "group": "Tài sản",
+      "page": "catalog",
+      "functions": [
+        "Danh mục nhóm thiết bị",
+        "Danh mục thiết bị, vật tư",
+        "Từ điển tên viết tắt",
+        "Đơn vị tính & quy cách",
+        "Định mức tồn tối thiểu",
+        "Nhập/xuất danh mục CSV"
+      ]
+    },
+    {
+      "key": "warehouses",
+      "label": "Kho & địa điểm",
+      "icon": "⌂",
+      "group": "Tài sản",
+      "page": "warehouses",
+      "functions": [
+        "Danh sách kho/địa điểm",
+        "Người phụ trách kho",
+        "Tồn kho theo kho",
+        "Ma trận tồn kho thiết bị × kho",
+        "Ngưỡng cảnh báo theo kho",
+        "Kho tạm / kho show (xe)"
+      ]
+    },
+    {
+      "key": "shows",
+      "label": "Lịch show & đặt chỗ",
+      "icon": "▤",
+      "group": "Vận hành",
+      "page": "shows",
+      "functions": [
+        "Tạo show (khách, địa điểm, người phụ trách)",
+        "Thiết bị đề nghị cho show",
+        "Giữ chỗ thiết bị theo thời gian",
+        "Đổi lịch / huỷ show",
+        "Lịch tuần / tháng",
+        "Sao chép show mẫu"
+      ]
+    },
+    {
+      "key": "availability",
+      "label": "Kiểm tra đủ – thiếu",
+      "icon": "⚖",
+      "group": "Vận hành",
+      "page": "availability",
+      "functions": [
+        "Đối chiếu tồn kho với thiết bị đã giữ chỗ",
+        "Tính phần thiếu theo từng show",
+        "Gửi cảnh báo cho kế toán/kho/kỹ thuật",
+        "Gợi ý đổi lịch / đổi thiết bị / chuyển kho / thuê ngoài",
+        "Xác nhận đã xử lý thiếu",
+        "Lịch sử cảnh báo thiếu"
+      ]
+    },
+    {
+      "key": "dispatches",
+      "label": "Phiếu xuất & duyệt",
+      "icon": "⇥",
+      "group": "Vận hành",
+      "page": "dispatches",
+      "functions": [
+        "Lập phiếu xuất từ show",
+        "Trình duyệt kho",
+        "Duyệt kỹ thuật",
+        "Xuất kho (trừ tồn, ghi thẻ kho)",
+        "Xuất từng phần, bổ sung sau",
+        "Từ chối / huỷ phiếu kèm lý do"
+      ]
+    },
+    {
+      "key": "handovers",
+      "label": "Bàn giao & nhận",
+      "icon": "⇄",
+      "group": "Vận hành",
+      "page": "handovers",
+      "functions": [
+        "Biên bản bàn giao kho → người đi show",
+        "Xác nhận số thực giao & người thực nhận",
+        "Chuyển trực tiếp giữa nhân viên / giữa show",
+        "Xác nhận hai bên + duyệt kho/kỹ thuật",
+        "Chuyển trách nhiệm người giữ + show liên quan",
+        "Lịch sử giữ thiết bị theo người"
+      ]
+    },
+    {
+      "key": "returns",
+      "label": "Trả đồ & tình trạng",
+      "icon": "⇤",
+      "group": "Vận hành",
+      "page": "returns",
+      "functions": [
+        "Chọn thiết bị từ phiếu đang giữ",
+        "Ghi số thực trả, phụ kiện, tình trạng, ảnh",
+        "Kho/kỹ thuật xác nhận nhận lại",
+        "Cộng lại tồn kho",
+        "Máy tốt → danh sách khả dụng",
+        "Máy hỏng / chờ kiểm → theo dõi riêng"
+      ]
+    },
+    {
+      "key": "repairs",
+      "label": "Báo hỏng & sửa chữa",
+      "icon": "✚",
+      "group": "Tài sản",
+      "page": "repairs",
+      "functions": [
+        "Báo lỗi theo quyền (máy nào, lỗi gì, ảnh, vị trí lỗi)",
+        "Kỹ thuật tiếp nhận, hẹn ngày hoàn thành",
+        "Trạng thái chưa xử lý / đang sửa / chờ phụ tùng / chờ kinh phí / đã sửa / đã kiểm",
+        "Đề nghị sửa kèm số tiền & mã QR chuyển khoản",
+        "Cảnh báo chưa có kinh phí / chưa có phương án",
+        "Xác nhận đạt → trở lại danh sách đi show + lịch sử theo máy"
+      ]
+    },
+    {
+      "key": "purchases",
+      "label": "Mua phụ tùng & thiết bị",
+      "icon": "▣",
+      "group": "Tài chính",
+      "page": "purchases",
+      "functions": [
+        "Kỹ thuật đề nghị",
+        "Kế toán xử lý (báo giá, NCC)",
+        "Giám đốc duyệt",
+        "Theo dõi thanh toán (tiền mặt / CK / QR)",
+        "Kho/kỹ thuật kiểm nhận → nhập kho",
+        "Từ chối / tạm hoãn kèm lý do"
+      ]
+    },
+    {
+      "key": "finance",
+      "label": "Chi phí & thanh toán",
+      "icon": "$",
+      "group": "Tài chính",
+      "page": "finance",
+      "functions": [
+        "Chi phí sửa chữa theo máy/show",
+        "Chi phí mua sắm theo tháng",
+        "Phiếu chi & trạng thái",
+        "Mã QR chuyển khoản",
+        "Công nợ nhà cung cấp",
+        "Xuất bảng chi phí"
+      ]
+    },
+    {
+      "key": "stocktakes",
+      "label": "Kiểm kê 90 ngày",
+      "icon": "☑",
+      "group": "Tài sản",
+      "page": "stocktakes",
+      "functions": [
+        "Tạo đợt kiểm kê theo kho",
+        "Thông báo kho/kỹ thuật/người đi show/người được phân công",
+        "Nhập số thực tế",
+        "Đối chiếu chênh lệch",
+        "Xử lý chênh lệch bằng phiếu có lý do + lịch sử",
+        "Nhắc đợt kiểm kê tới"
+      ]
+    },
+    {
+      "key": "moves",
+      "label": "Thẻ kho & biến động",
+      "icon": "≡",
+      "group": "Tài sản",
+      "page": "moves",
+      "functions": [
+        "Danh sách phiếu nhập/xuất/điều chỉnh",
+        "Lọc theo thiết bị/kho/thời gian",
+        "Số dư sau từng giao dịch",
+        "Điều chỉnh tồn có lý do",
+        "Xuất Excel",
+        "Truy vết chứng từ gốc"
+      ]
+    },
+    {
+      "key": "itemhistory",
+      "label": "Lịch sử từng máy",
+      "icon": "◷",
+      "group": "Tài sản",
+      "page": "itemhistory",
+      "functions": [
+        "Toàn bộ vòng đời thiết bị",
+        "Các show đã đi",
+        "Lịch sử lỗi & sửa chữa",
+        "Người đã giữ",
+        "Chi phí đã bỏ ra",
+        "In lý lịch thiết bị"
+      ]
+    },
+    {
+      "key": "alerts",
+      "label": "Cảnh báo & thông báo",
+      "icon": "!",
+      "group": "Điều hành",
+      "page": "alerts",
+      "functions": [
+        "Thiếu thiết bị cho show",
+        "Máy hỏng chưa xử lý",
+        "Chờ kinh phí / chờ duyệt",
+        "Kiểm kê quá hạn",
+        "Tồn dưới định mức",
+        "Đánh dấu đã xử lý"
+      ]
+    },
+    {
+      "key": "reports",
+      "label": "Báo cáo",
+      "icon": "▥",
+      "group": "Điều hành",
+      "page": "reports",
+      "functions": [
+        "Tồn kho hiện tại",
+        "Thiết bị đang đi show (ai giữ, ở đâu, khi nào trả)",
+        "Máy hỏng / đang sửa",
+        "Chi phí sửa chữa – mua sắm",
+        "Hiệu suất sử dụng thiết bị",
+        "Xuất CSV / In"
+      ]
+    },
+    {
+      "key": "users",
+      "label": "Người dùng & phân quyền",
+      "icon": "◍",
+      "group": "Hệ thống",
+      "page": "users",
+      "functions": [
+        "Tài khoản 5 vai trò",
+        "Mật khẩu / PIN",
+        "Bật/tắt tài khoản",
+        "Phân quyền theo phân hệ",
+        "Nhật ký đăng nhập",
+        "Đổi vai trò"
+      ]
+    },
+    {
+      "key": "audit",
+      "label": "Nhật ký hoạt động",
+      "icon": "⌘",
+      "group": "Hệ thống",
+      "page": "audit",
+      "functions": [
+        "Ai lấy – giao – nhận – trả – sửa dữ liệu",
+        "Lọc theo người/thời gian/bảng",
+        "Xem chi tiết thay đổi",
+        "Xuất nhật ký",
+        "Chống sửa/xoá dấu vết",
+        "Truy vết chứng từ"
+      ]
+    },
+    {
+      "key": "settings",
+      "label": "Cài đặt hệ thống",
+      "icon": "⚙",
+      "group": "Hệ thống",
+      "page": "settings",
+      "functions": [
+        "Thông tin công ty",
+        "Danh mục viết tắt & quy ước",
+        "Chu kỳ kiểm kê",
+        "Sao lưu dữ liệu",
+        "Phục hồi dữ liệu",
+        "Xoá dữ liệu demo"
+      ]
+    },
+    {
+      "key": "guide",
+      "label": "Hướng dẫn sử dụng",
+      "icon": "?",
+      "group": "Hệ thống",
+      "page": "guide",
+      "functions": [
+        "Quy trình chuẩn 8 bước",
+        "Phân quyền từng vai trò",
+        "Câu hỏi thường gặp",
+        "Ảnh minh hoạ quy trình",
+        "Quy ước tên viết tắt",
+        "Liên hệ hỗ trợ"
+      ]
+    },
+    {
+      "key": "functions",
+      "label": "132 chức năng",
+      "icon": "☰",
+      "group": "Hệ thống",
+      "page": "functions",
+      "functions": [
+        "Toàn bộ khung 22 phân hệ",
+        "Đối chiếu chức năng đã có",
+        "Ghi chú phần chưa cần",
+        "Lọc theo phân hệ",
+        "In khung chức năng",
+        "Đề xuất bổ sung"
+      ]
+    },
+    {
+      "key": "integrations",
+      "label": "Tích hợp & mở rộng",
+      "icon": "⇱",
+      "group": "Hệ thống",
+      "page": "integrations",
+      "functions": [
+        "Nhập dữ liệu từ Excel/CSV",
+        "Xuất dữ liệu toàn bộ",
+        "API mở (JSON)",
+        "Mã QR thiết bị/phiếu",
+        "Nhiều máy trong LAN",
+        "Kết nối mở rộng (Zalo/Telegram/ERP)"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "users",
+      "label": "Người dùng",
+      "table": "users",
+      "fields": [
+        {
+          "name": "username",
+          "label": "Tên đăng nhập",
+          "type": "text",
+          "req": true
+        },
+        {
+          "name": "full_name",
+          "label": "Họ tên",
+          "type": "text",
+          "req": true
+        },
+        {
+          "name": "role",
+          "label": "Vai trò",
+          "type": "select",
+          "options": [
+            {
+              "v": "director",
+              "l": "Giám đốc"
+            },
+            {
+              "v": "accountant",
+              "l": "Kế toán"
+            },
+            {
+              "v": "warehouse",
+              "l": "Kho"
+            },
+            {
+              "v": "technician",
+              "l": "Kỹ thuật"
+            },
+            {
+              "v": "staff",
+              "l": "Nhân viên"
+            }
+          ],
+          "req": true
+        },
+        {
+          "name": "phone",
+          "label": "Điện thoại",
+          "type": "text"
+        },
+        {
+          "name": "pin",
+          "label": "Mật khẩu",
+          "type": "password"
+        },
+        {
+          "name": "active",
+          "label": "Đang dùng",
+          "type": "bool"
+        }
+      ],
+      "list": [
+        "username",
+        "full_name",
+        "role",
+        "phone",
+        "active"
+      ],
+      "search": [
+        "username",
+        "full_name",
+        "phone"
+      ],
+      "order": "id ASC",
+      "module": "users"
+    },
+    {
+      "name": "categories",
+      "label": "Nhóm thiết bị",
+      "table": "categories",
+      "fields": [
+        {
+          "name": "code",
+          "label": "Mã nhóm",
+          "type": "text"
+        },
+        {
+          "name": "name",
+          "label": "Tên nhóm",
+          "type": "text",
+          "req": true
+        },
+        {
+          "name": "kind",
+          "label": "Loại",
+          "type": "select",
+          "options": [
+            {
+              "v": "device",
+              "l": "Thiết bị"
+            },
+            {
+              "v": "material",
+              "l": "Vật tư"
+            },
+            {
+              "v": "part",
+              "l": "Phụ tùng"
+            }
+          ]
+        },
+        {
+          "name": "note",
+          "label": "Ghi chú",
+          "type": "textarea"
+        }
+      ],
+      "list": [
+        "code",
+        "name",
+        "kind",
+        "note"
+      ],
+      "search": [
+        "code",
+        "name"
+      ],
+      "order": "name ASC",
+      "module": "catalog"
+    },
+    {
+      "name": "items",
+      "label": "Thiết bị / vật tư",
+      "table": "items",
+      "fields": [
+        {
+          "name": "code",
+          "label": "Mã",
+          "type": "text",
+          "req": true
+        },
+        {
+          "name": "name",
+          "label": "Tên thiết bị",
+          "type": "text",
+          "req": true
+        },
+        {
+          "name": "abbr",
+          "label": "Viết tắt",
+          "type": "text"
+        },
+        {
+          "name": "category_id",
+          "label": "Nhóm",
+          "type": "ref",
+          "ref": "categories"
+        },
+        {
+          "name": "unit",
+          "label": "Đơn vị",
+          "type": "text"
+        },
+        {
+          "name": "kind",
+          "label": "Loại",
+          "type": "select",
+          "options": [
+            {
+              "v": "device",
+              "l": "Thiết bị"
+            },
+            {
+              "v": "material",
+              "l": "Vật tư"
+            },
+            {
+              "v": "part",
+              "l": "Phụ tùng"
+            }
+          ]
+        },
+        {
+          "name": "min_stock",
+          "label": "Tồn tối thiểu",
+          "type": "num"
+        },
+        {
+          "name": "serial_tracked",
+          "label": "Quản lý số serial",
+          "type": "bool"
+        },
+        {
+          "name": "note",
+          "label": "Ghi chú",
+          "type": "textarea"
+        },
+        {
+          "name": "photo",
+          "label": "Ảnh",
+          "type": "text"
+        }
+      ],
+      "list": [
+        "code",
+        "name",
+        "abbr",
+        "category_id",
+        "unit",
+        "kind",
+        "min_stock"
+      ],
+      "search": [
+        "code",
+        "name",
+        "abbr",
+        "note"
+      ],
+      "order": "name ASC",
+      "module": "catalog"
+    },
+    {
+      "name": "abbrs",
+      "label": "Từ điển viết tắt",
+      "table": "abbrs",
+      "fields": [
+        {
+          "name": "code",
+          "label": "Viết tắt",
+          "type": "text",
+          "req": true
+        },
+        {
+          "name": "meaning",
+          "label": "Nghĩa đầy đủ",
+          "type": "text",
+          "req": true
+        },
+        {
+          "name": "kind",
+          "label": "Nhóm",
+          "type": "select",
+          "options": [
+            {
+              "v": "item",
+              "l": "Thiết bị"
+            },
+            {
+              "v": "field",
+              "l": "Quy ước số liệu"
+            },
+            {
+              "v": "other",
+              "l": "Khác"
+            }
+          ]
+        },
+        {
+          "name": "note",
+          "label": "Ghi chú",
+          "type": "textarea"
+        }
+      ],
+      "list": [
+        "code",
+        "meaning",
+        "kind",
+        "note"
+      ],
+      "search": [
+        "code",
+        "meaning"
+      ],
+      "order": "code ASC",
+      "module": "catalog"
+    },
+    {
+      "name": "warehouses",
+      "label": "Kho / địa điểm",
+      "table": "warehouses",
+      "fields": [
+        {
+          "name": "code",
+          "label": "Mã kho",
+          "type": "text",
+          "req": true
+        },
+        {
+          "name": "name",
+          "label": "Tên kho",
+          "type": "text",
+          "req": true
+        },
+        {
+          "name": "address",
+          "label": "Địa chỉ",
+          "type": "text"
+        },
+        {
+          "name": "keeper_id",
+          "label": "Thủ kho",
+          "type": "ref",
+          "ref": "users"
+        },
+        {
+          "name": "active",
+          "label": "Đang dùng",
+          "type": "bool"
+        }
+      ],
+      "list": [
+        "code",
+        "name",
+        "address",
+        "keeper_id",
+        "active"
+      ],
+      "search": [
+        "code",
+        "name",
+        "address"
+      ],
+      "order": "name ASC",
+      "module": "warehouses"
+    },
+    {
+      "name": "alerts",
+      "label": "Cảnh báo",
+      "table": "alerts",
+      "fields": [
+        {
+          "name": "level",
+          "label": "Mức",
+          "type": "select",
+          "options": [
+            {
+              "v": "danger",
+              "l": "Nghiêm trọng"
+            },
+            {
+              "v": "warn",
+              "l": "Cần xử lý"
+            },
+            {
+              "v": "info",
+              "l": "Thông tin"
+            }
+          ]
+        },
+        {
+          "name": "atype",
+          "label": "Loại",
+          "type": "text"
+        },
+        {
+          "name": "title",
+          "label": "Tiêu đề",
+          "type": "text",
+          "req": true
+        },
+        {
+          "name": "body",
+          "label": "Nội dung",
+          "type": "textarea"
+        },
+        {
+          "name": "status",
+          "label": "Trạng thái",
+          "type": "select",
+          "options": [
+            {
+              "v": "open",
+              "l": "Mở"
+            },
+            {
+              "v": "resolved",
+              "l": "Đã xử lý"
+            }
+          ]
+        },
+        {
+          "name": "created_at",
+          "label": "Lúc",
+          "type": "text"
+        }
+      ],
+      "list": [
+        "level",
+        "title",
+        "body",
+        "status",
+        "created_at"
+      ],
+      "search": [
+        "title",
+        "body"
+      ],
+      "order": "id DESC",
+      "module": "alerts"
+    },
+    {
+      "name": "audit",
+      "label": "Nhật ký",
+      "table": "audit",
+      "fields": [
+        {
+          "name": "created_at",
+          "label": "Lúc",
+          "type": "text"
+        },
+        {
+          "name": "user_name",
+          "label": "Người làm",
+          "type": "text"
+        },
+        {
+          "name": "action",
+          "label": "Hành động",
+          "type": "text"
+        },
+        {
+          "name": "entity",
+          "label": "Bảng",
+          "type": "text"
+        },
+        {
+          "name": "entity_id",
+          "label": "ID",
+          "type": "num"
+        },
+        {
+          "name": "detail",
+          "label": "Chi tiết",
+          "type": "text"
+        }
+      ],
+      "list": [
+        "created_at",
+        "user_name",
+        "action",
+        "entity",
+        "entity_id",
+        "detail"
+      ],
+      "search": [
+        "user_name",
+        "action",
+        "detail",
+        "entity"
+      ],
+      "order": "id DESC",
+      "module": "audit",
+      "noDel": true
+    },
+    {
+      "name": "stock_moves",
+      "label": "Thẻ kho",
+      "table": "stock_moves",
+      "fields": [
+        {
+          "name": "created_at",
+          "label": "Lúc",
+          "type": "text"
+        },
+        {
+          "name": "item_id",
+          "label": "Thiết bị",
+          "type": "ref",
+          "ref": "items"
+        },
+        {
+          "name": "warehouse_id",
+          "label": "Kho",
+          "type": "ref",
+          "ref": "warehouses"
+        },
+        {
+          "name": "mtype",
+          "label": "Loại",
+          "type": "select",
+          "options": [
+            {
+              "v": "in",
+              "l": "Nhập"
+            },
+            {
+              "v": "out",
+              "l": "Xuất"
+            },
+            {
+              "v": "adjust",
+              "l": "Điều chỉnh"
+            },
+            {
+              "v": "broken",
+              "l": "Hỏng"
+            },
+            {
+              "v": "fix",
+              "l": "Sửa xong"
+            }
+          ]
+        },
+        {
+          "name": "qty",
+          "label": "SL",
+          "type": "num"
+        },
+        {
+          "name": "ref_code",
+          "label": "Chứng từ",
+          "type": "text"
+        },
+        {
+          "name": "note",
+          "label": "Ghi chú",
+          "type": "text"
+        }
+      ],
+      "list": [
+        "created_at",
+        "item_id",
+        "warehouse_id",
+        "mtype",
+        "qty",
+        "ref_code",
+        "note"
+      ],
+      "search": [
+        "ref_code",
+        "note"
+      ],
+      "order": "id DESC",
+      "module": "moves",
+      "noDel": true
+    }
+  ],
+  "roles": [
+    {
+      "v": "director",
+      "l": "Giám đốc"
+    },
+    {
+      "v": "accountant",
+      "l": "Kế toán"
+    },
+    {
+      "v": "warehouse",
+      "l": "Kho"
+    },
+    {
+      "v": "technician",
+      "l": "Kỹ thuật"
+    },
+    {
+      "v": "staff",
+      "l": "Nhân viên"
+    }
+  ],
+  "perms_by_role": {
+    "director": {
+      "alerts": "rw",
+      "audit": "r",
+      "availability": "rw",
+      "catalog": "rw",
+      "dashboard": "r",
+      "dispatches": "rw",
+      "finance": "rw",
+      "functions": "r",
+      "guide": "r",
+      "handovers": "rw",
+      "integrations": "rw",
+      "itemhistory": "r",
+      "moves": "rw",
+      "purchases": "rw",
+      "repairs": "rw",
+      "reports": "r",
+      "returns": "rw",
+      "settings": "rw",
+      "shows": "rw",
+      "stocktakes": "rw",
+      "users": "rw",
+      "warehouses": "rw"
+    },
+    "accountant": {
+      "alerts": "rw",
+      "audit": "r",
+      "availability": "rw",
+      "catalog": "r",
+      "dashboard": "r",
+      "dispatches": "r",
+      "finance": "rw",
+      "functions": "r",
+      "guide": "r",
+      "handovers": "r",
+      "itemhistory": "r",
+      "moves": "r",
+      "purchases": "rw",
+      "repairs": "r",
+      "reports": "r",
+      "returns": "r",
+      "shows": "r",
+      "stocktakes": "r",
+      "warehouses": "r"
+    },
+    "warehouse": {
+      "alerts": "rw",
+      "audit": "r",
+      "availability": "r",
+      "catalog": "rw",
+      "dashboard": "r",
+      "dispatches": "rw",
+      "finance": "-",
+      "functions": "r",
+      "guide": "r",
+      "handovers": "rw",
+      "itemhistory": "r",
+      "moves": "rw",
+      "purchases": "r",
+      "repairs": "rw",
+      "reports": "r",
+      "returns": "rw",
+      "shows": "r",
+      "stocktakes": "rw",
+      "warehouses": "rw"
+    },
+    "technician": {
+      "alerts": "rw",
+      "audit": "r",
+      "availability": "rw",
+      "catalog": "rw",
+      "dashboard": "r",
+      "dispatches": "rw",
+      "finance": "r",
+      "functions": "r",
+      "guide": "r",
+      "handovers": "rw",
+      "itemhistory": "r",
+      "moves": "r",
+      "purchases": "rw",
+      "repairs": "rw",
+      "reports": "r",
+      "returns": "rw",
+      "shows": "r",
+      "stocktakes": "rw",
+      "warehouses": "r"
+    },
+    "staff": {
+      "alerts": "r",
+      "audit": "-",
+      "availability": "r",
+      "catalog": "r",
+      "dashboard": "r",
+      "dispatches": "rw",
+      "finance": "-",
+      "functions": "r",
+      "guide": "r",
+      "handovers": "rw",
+      "itemhistory": "r",
+      "moves": "r",
+      "purchases": "rw",
+      "repairs": "rw",
+      "reports": "r",
+      "returns": "rw",
+      "shows": "rw",
+      "stocktakes": "r",
+      "warehouses": "r"
+    }
+  }
+}
