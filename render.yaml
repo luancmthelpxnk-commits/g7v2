@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: g7-manager-v2
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn server:app --host 0.0.0.0 --port $PORT
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.11.9"
+      - key: G7_DATA_DIR
+        value: /tmp/g7-data
+    healthCheckPath: /api/health
